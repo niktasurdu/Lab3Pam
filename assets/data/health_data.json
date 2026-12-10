@@ -1,0 +1,265 @@
+{
+  "homeScreen": {
+    "user": {
+      "name": "Jonathan",
+      "greeting": "Hi, Jonathan",
+      "subtitle": "May you always be healthy!",
+      "avatarUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=80"
+    },
+    "notifications": {
+      "hasUnread": true
+    },
+    "search": {
+      "hint": "Search something"
+    },
+    "appointment": {
+      "title": "Appointment",
+      "date": "22 October, 2023",
+      "time": "08:00 AM - 10.30 AM",
+      "doctor": {
+        "name": "Dr. Richar Kandowen",
+        "specialty": "Child Specialist",
+        "avatarUrl": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=160&q=80"
+      }
+    },
+    "healthServices": [
+      { "id": "tooth", "name": "Tooth", "iconUrl": "https://api.iconify.design/mdi/tooth-outline.svg?color=%23FF6B6B&width=64" },
+      { "id": "eye", "name": "Eye", "iconUrl": "https://api.iconify.design/mdi/eye-outline.svg?color=%232F8FA8&width=64" },
+      { "id": "lungs", "name": "Lungs", "iconUrl": "https://api.iconify.design/mdi/lungs.svg?color=%23FF6B6B&width=64" },
+      { "id": "ear", "name": "Ear", "iconUrl": "https://api.iconify.design/mdi/ear-hearing.svg?color=%23FFB36B&width=64" },
+      { "id": "heart", "name": "Heart", "iconUrl": "https://api.iconify.design/mdi/heart-pulse.svg?color=%23FF6B6B&width=64" },
+      { "id": "brain", "name": "Brain", "iconUrl": "https://api.iconify.design/mdi/brain.svg?color=%232F8FA8&width=64" },
+      { "id": "skin", "name": "Skin", "iconUrl": "https://api.iconify.design/mdi/hand-back-right-outline.svg?color=%23FFB36B&width=64" },
+      { "id": "bones", "name": "Bones", "iconUrl": "https://api.iconify.design/mdi/bone.svg?color=%232F8FA8&width=64" }
+    ],
+    "nearbyDoctors": [
+      {
+        "id": "doctor-001",
+        "name": "Dr. Emmly Lestiryno",
+        "specialty": "General Practitioner",
+        "category": "lungs",
+        "distance": "3167 Durgan Shores - 500M from you",
+        "distanceMeters": 500,
+        "rating": 4.8,
+        "price": 60.0,
+        "clinic": "Medpark Medical Center",
+        "description": "Dr. Emmly Lestiryno provides general consultations for the whole family, rapid diagnostics and personalized treatment plans based on European standards.",
+        "workingHours": ["08.30 AM", "10.00 AM", "01.30 PM", "04.00 PM"],
+        "avatarUrl": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=160&q=80",
+        "isFavorite": false
+      },
+      {
+        "id": "doctor-002",
+        "name": "Dr. Sonja Litel",
+        "specialty": "Dental Specialist",
+        "category": "tooth",
+        "distance": "950 Sigrid Port - 753M from you",
+        "distanceMeters": 753,
+        "rating": 5.0,
+        "price": 110.0,
+        "clinic": "Dentaria Dental Clinic",
+        "description": "Specialist in cosmetic dentistry and implantology. Uses advanced technologies for a healthy and bright smile.",
+        "workingHours": ["09.00 AM", "11.00 AM", "02.00 PM", "05.00 PM"],
+        "avatarUrl": "https://images.unsplash.com/photo-1538108149393-fbbd81895907?auto=format&fit=crop&w=160&q=80",
+        "isFavorite": false
+      },
+      {
+        "id": "doctor-003",
+        "name": "Dr.Upul",
+        "specialty": "Dental Surgeon",
+        "category": "tooth",
+        "distance": "12 Stefan cel Mare Blvd - 1.2KM from you",
+        "distanceMeters": 1200,
+        "rating": 4.9,
+        "price": 120.0,
+        "clinic": "Denteeth",
+        "description": "Worem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate leo et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis. Ut commodo efficitur neque. Ut diam quam, semper iaculis condimentum et, vestibulum eu nisl.",
+        "workingHours": ["10.00 AM", "11.00 AM", "12.00 PM"],
+        "avatarUrl": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=300&q=80",
+        "isFavorite": true
+      },
+      {
+        "id": "doctor-004",
+        "name": "Dr. Richar Kandowen",
+        "specialty": "Child Specialist",
+        "category": "lungs",
+        "distance": "45 Burebista St - 317M from you",
+        "distanceMeters": 317,
+        "rating": 4.9,
+        "price": 75.0,
+        "clinic": "Mother and Child Institute",
+        "description": "Dr. Richar Kandowen has extensive experience in pediatrics and child healthcare, offering detailed consultations and modern treatments.",
+        "workingHours": ["09.00 AM", "10.30 AM", "12.00 PM", "03.00 PM"],
+        "avatarUrl": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=160&q=80",
+        "isFavorite": false
+      },
+      {
+        "id": "doctor-005",
+        "name": "Dr. Ana Munteanu",
+        "specialty": "Ophthalmologist",
+        "category": "eye",
+        "distance": "7 Grenoble St - 2.1KM from you",
+        "distanceMeters": 2100,
+        "rating": 4.7,
+        "price": 70.0,
+        "clinic": "German Diagnostic Center",
+        "description": "Specialist in diagnosis and treatment of eye conditions, laser vision correction and cataract surgery.",
+        "workingHours": ["09.00 AM", "11.30 AM", "02.00 PM", "04.30 PM"],
+        "avatarUrl": "https://images.unsplash.com/photo-1594824813574-1296c5c02b37?auto=format&fit=crop&w=160&q=80",
+        "isFavorite": false
+      },
+      {
+        "id": "doctor-006",
+        "name": "Dr. Ion Ceban",
+        "specialty": "Cardiologist",
+        "category": "heart",
+        "distance": "29/1 Testemitanu St - 1.5KM from you",
+        "distanceMeters": 1500,
+        "rating": 4.9,
+        "price": 90.0,
+        "clinic": "Cardiology Institute",
+        "description": "Cardiologist experienced in echocardiography, ECG monitoring and cardiovascular disease treatment.",
+        "workingHours": ["08.00 AM", "10.30 AM", "01.00 PM"],
+        "avatarUrl": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=160&q=80",
+        "isFavorite": false
+      },
+      {
+        "id": "doctor-007",
+        "name": "Dr. Elena Rusu",
+        "specialty": "Neurologist",
+        "category": "brain",
+        "distance": "20 Toma Ciorba St - 2.4KM from you",
+        "distanceMeters": 2400,
+        "rating": 4.8,
+        "price": 85.0,
+        "clinic": "Municipal Clinical Hospital",
+        "description": "Specialist in nervous system disorders, migraines, back pain and neurovascular conditions.",
+        "workingHours": ["09.30 AM", "12.00 PM", "02.30 PM"],
+        "avatarUrl": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=160&q=80",
+        "isFavorite": false
+      },
+      {
+        "id": "doctor-008",
+        "name": "Dr. Vasile Bivol",
+        "specialty": "ENT Specialist",
+        "category": "ear",
+        "distance": "3 Dacia Blvd - 1.8KM from you",
+        "distanceMeters": 1800,
+        "rating": 4.6,
+        "price": 65.0,
+        "clinic": "Extramed Medical Center",
+        "description": "Modern diagnosis and treatment for ear, nose and throat conditions in adults and children.",
+        "workingHours": ["09.00 AM", "11.00 AM", "03.30 PM"],
+        "avatarUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=160&q=80",
+        "isFavorite": false
+      },
+      {
+        "id": "doctor-009",
+        "name": "Dr. Natalia Cheptene",
+        "specialty": "Dermatologist",
+        "category": "skin",
+        "distance": "88 Mihai Viteazul St - 800M from you",
+        "distanceMeters": 800,
+        "rating": 4.9,
+        "price": 72.0,
+        "clinic": "DermaPrime Clinic",
+        "description": "Esthetic and medical dermatology, treatment of skin conditions, acne and mole videodermatoscopy.",
+        "workingHours": ["10.00 AM", "01.00 PM", "04.00 PM"],
+        "avatarUrl": "https://images.unsplash.com/photo-1594824813574-1296c5c02b37?auto=format&fit=crop&w=160&q=80",
+        "isFavorite": false
+      },
+      {
+        "id": "doctor-010",
+        "name": "Dr. Oleg Gurau",
+        "specialty": "Orthopedist",
+        "category": "bones",
+        "distance": "11 Columna St - 3.0KM from you",
+        "distanceMeters": 3000,
+        "rating": 4.8,
+        "price": 105.0,
+        "clinic": "Holy Trinity Hospital",
+        "description": "Specialist in traumatology, musculoskeletal surgery and advanced medical recovery.",
+        "workingHours": ["08.30 AM", "11.00 AM", "02.00 PM"],
+        "avatarUrl": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=160&q=80",
+        "isFavorite": false
+      },
+      {
+        "id": "doctor-011",
+        "name": "Dr. Radu Cazacu",
+        "specialty": "Senior Cardiologist",
+        "category": "heart",
+        "distance": "24 Andrei Doga St - 1.1KM from you",
+        "distanceMeters": 1100,
+        "rating": 5.0,
+        "price": 115.0,
+        "clinic": "Medpark Medical Center",
+        "description": "Expert in interventional cardiology and minimally invasive cardiovascular surgery.",
+        "workingHours": ["09.00 AM", "11.30 AM", "03.00 PM"],
+        "avatarUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=160&q=80",
+        "isFavorite": false
+      },
+      {
+        "id": "doctor-012",
+        "name": "Dr. Mariana Ciorba",
+        "specialty": "Orthodontist",
+        "category": "tooth",
+        "distance": "5 Ismail St - 850M from you",
+        "distanceMeters": 850,
+        "rating": 4.9,
+        "price": 95.0,
+        "clinic": "Omnident Dental Clinic",
+        "description": "Correction of teeth alignment and occlusion in children and adults using modern braces.",
+        "workingHours": ["10.00 AM", "12.30 PM", "03.30 PM"],
+        "avatarUrl": "https://images.unsplash.com/photo-1594824813574-1296c5c02b37?auto=format&fit=crop&w=160&q=80",
+        "isFavorite": false
+      }
+    ]
+  },
+  "appointmentDetails": {
+    "title": "Appointment",
+    "doctor": {
+      "name": "Dr.Upul",
+      "clinic": "Denteeth",
+      "avatarUrl": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=300&q=80",
+      "actions": {
+        "message": true,
+        "call": true,
+        "videoCall": true
+      }
+    },
+    "payment": {
+      "label": "Payment",
+      "amount": 120.0,
+      "currency": "USD",
+      "formatted": "$120.00"
+    },
+    "details": {
+      "title": "Details",
+      "description": "Worem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate leo et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis. Ut commodo efficitur neque. Ut diam quam, semper iaculis condimentum et, vestibulum eu nisl."
+    },
+    "workingHours": {
+      "title": "Working Hours",
+      "showAll": true,
+      "slots": [
+        { "id": "10am", "label": "10.00 AM", "selected": false },
+        { "id": "11am", "label": "11.00 AM", "selected": true },
+        { "id": "12pm", "label": "12.00 PM", "selected": false }
+      ]
+    },
+    "date": {
+      "title": "Date",
+      "showAll": true,
+      "slots": [
+        { "id": "sun-4", "label": "Sun 4", "selected": true },
+        { "id": "mon-5", "label": "Mon 5", "selected": false },
+        { "id": "tue-6", "label": "Tue 6", "selected": false }
+      ]
+    },
+    "actions": {
+      "bookAppointment": {
+        "label": "Book an Appointment",
+        "enabled": true
+      }
+    }
+  }
+}
